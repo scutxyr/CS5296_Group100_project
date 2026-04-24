@@ -1,0 +1,15 @@
+\begin{tabular}{llrrr}
+\toprule
+Mix & Policy & Throughput & p95 Lat. & SLO Viol. \\
+\midrule
+balanced & fixed\_128 & 4.74 & 20470.03 & 0.46 \\
+balanced & fixed\_256 & 3.88 & 59789.76 & 0.95 \\
+balanced & adaptive & 4.77 & 17450.47 & 0.37 \\
+context\_heavy & fixed\_128 & 4.7 & 17783.8 & 0.59 \\
+context\_heavy & fixed\_256 & 3.85 & 60347.34 & 0.95 \\
+context\_heavy & adaptive & 4.68 & 18437.61 & 0.64 \\
+generation\_heavy & fixed\_128 & 1.85 & 383528.36 & 0.97 \\
+generation\_heavy & fixed\_256 & 1.59 & 485532.04 & 0.98 \\
+generation\_heavy & adaptive & 2.48 & 221823.62 & 0.97 \\
+\bottomrule
+\end{tabular}

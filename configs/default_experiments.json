@@ -1,0 +1,29 @@
+{
+  "num_requests": 1200,
+  "seed": 42,
+  "max_batch_seqs": 32,
+  "max_token_budget": 2048,
+  "policies": [
+    "full_prefill",
+    "fixed_128",
+    "fixed_256",
+    "fixed_512",
+    "adaptive"
+  ],
+  "load_sweep": {
+    "arrival_rates_rps": [
+      2,
+      4,
+      5,
+      6
+    ]
+  },
+  "mix_sensitivity": {
+    "arrival_rate_rps": 5,
+    "mixes": [
+      "balanced",
+      "context_heavy",
+      "generation_heavy"
+    ]
+  }
+}
